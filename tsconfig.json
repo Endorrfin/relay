@@ -1,0 +1,8 @@
+{
+  "//": "Root orchestrator for project references (tsc -b). Не виконує emit сам — делегує пакетам.",
+  "files": [],
+  "references": [
+    { "path": "./packages/shared" },
+    { "path": "./packages/server" }
+  ]
+}

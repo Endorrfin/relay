@@ -1,0 +1,29 @@
+{
+  "name": "relay",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Real-time messaging service as a Node.js internals deep-dive lab",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "check:runtime": "tsx packages/server/src/check-runtime.ts",
+    "dev:server": "tsx watch packages/server/src/index.ts",
+    "start:server": "tsx packages/server/src/index.ts",
+    "typecheck": "tsc -b",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@typescript-eslint/eslint-plugin": "^8.20.0",
+    "@typescript-eslint/parser": "^8.20.0",
+    "eslint": "^9.18.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

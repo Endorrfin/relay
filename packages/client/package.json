@@ -1,0 +1,7 @@
+{
+  "name": "@relay/client",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static HTML/CSS/JS. Browser-native ESM, no bundler (until Phase 4)."
+}
